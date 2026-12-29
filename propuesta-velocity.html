@@ -1,0 +1,1808 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <meta name="robots" content="index, follow" />
+  <title>Zapatos Radical Velocity · Running y Estilo | Radical</title>
+  <meta name="description" content="Descubre los zapatos Radical Velocity con amortiguación geométrica, placa de fibra de carbono y colección para damas y estilo en movimiento." />
+  <meta property="og:type" content="website" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:title" content="Zapatos Radical Velocity · Running y Estilo | Radical" />
+  <meta property="og:description" content="Amortiguación geométrica de doble densidad, placa de fibra de carbono de 1.4 mm y colección Radical para damas y caballeros." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Zapatos Radical Velocity",
+    "description": "Presentación interactiva de los zapatos Radical Velocity con amortiguación geométrica, despiece en 3 capas y colección para damas y estilo en movimiento.",
+    "inLanguage": "es",
+    "publisher": {
+      "@type": "Organization",
+      "name": "Radical"
+    }
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;700&display=swap" rel="stylesheet" />
+  <style>
+    /* ========================================================================
+       NIKE DESIGN SYSTEM TOKENS & @PROPERTY --ambiente
+       ======================================================================== */
+    @property --ambiente {
+      syntax: '<color>';
+      inherits: true;
+      initial-value: #f5f5f5;
+    }
+
+    :root {
+      --ambiente: #f5f5f5;
+      --primary: #111111;
+      --on-primary: #ffffff;
+      --canvas: #ffffff;
+      --soft-cloud: #f5f5f5;
+      --ink: #111111;
+      --charcoal: #39393b;
+      --ash: #4b4b4d;
+      --mute: #707072;
+      --stone: #9e9ea0;
+      --hairline: #cacacb;
+      --hairline-soft: #e5e5e5;
+
+      /* Semantic */
+      --sale: #d30005;
+      --sale-deep: #780700;
+      --success: #007d48;
+      --success-bright: #1eaa52;
+      --info: #1151ff;
+      --info-deep: #0034e3;
+
+      /* Category Accents (restrained: swatches & category moments only) */
+      --accent-pink: #ed1aa0;
+      --accent-purple-soft: #beaffd;
+      --accent-teal: #0a7281;
+
+      /* Typography */
+      --font-display: 'Bebas Neue', 'Helvetica Neue', Arial, sans-serif;
+      --font-ui: 'Inter', 'Helvetica Neue', Arial, sans-serif;
+
+      /* Radii */
+      --rounded-none: 0px;
+      --rounded-sm: 18px;
+      --rounded-md: 24px;
+      --rounded-lg: 30px;
+      --rounded-full: 9999px;
+
+      /* Spacing (8px base) */
+      --sp-xxs: 2px;
+      --sp-xs: 4px;
+      --sp-sm: 8px;
+      --sp-md: 12px;
+      --sp-lg: 18px;
+      --sp-xl: 24px;
+      --sp-xxl: 30px;
+      --sp-section: 48px;
+    }
+
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      background-color: var(--canvas);
+      color: var(--ink);
+      font-family: var(--font-ui);
+      font-size: 16px;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    body {
+      background-color: var(--ambiente);
+      color: var(--ink);
+      line-height: 1.5;
+      transition: --ambiente 600ms ease, background-color 600ms ease;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    button {
+      font-family: inherit;
+      cursor: pointer;
+    }
+
+    :focus-visible {
+      outline: 2px solid var(--ink);
+      outline-offset: 2px;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1440px;
+      margin: 0 auto;
+      padding-left: var(--sp-xl);
+      padding-right: var(--sp-xl);
+    }
+
+    .section {
+      margin-top: var(--sp-section);
+    }
+
+    /* ========================================================================
+       TYPOGRAPHY SCALE
+       ======================================================================== */
+    .display-campaign {
+      font-family: var(--font-display);
+      font-size: 96px;
+      font-weight: 500;
+      line-height: 0.9;
+      letter-spacing: -0.005em;
+      text-transform: uppercase;
+    }
+
+    .heading-xl {
+      font-size: 32px;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    .heading-lg {
+      font-size: 24px;
+      font-weight: 500;
+      line-height: 1.2;
+    }
+
+    .heading-md {
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.75;
+    }
+
+    .body-md {
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.5;
+    }
+
+    .body-strong {
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .caption-md {
+      font-size: 14px;
+      font-weight: 500;
+      line-height: 1.5;
+      color: var(--mute);
+    }
+
+    .caption-sm {
+      font-size: 12px;
+      font-weight: 500;
+      line-height: 1.5;
+    }
+
+    .utility-xs {
+      font-size: 9px;
+      font-weight: 500;
+      line-height: 1.75;
+      color: var(--mute);
+    }
+
+    .link-md {
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.75;
+      text-decoration: underline;
+    }
+
+    /* ========================================================================
+       NAVIGATION: UTILITY BAR + PRIMARY NAV
+       ======================================================================== */
+    .utility-bar {
+      background-color: var(--soft-cloud);
+      color: var(--ink);
+      height: 36px;
+      display: flex;
+      align-items: center;
+    }
+
+    .utility-inner {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .utility-links {
+      display: flex;
+      gap: var(--sp-md);
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .utility-links a:hover {
+      color: var(--mute);
+    }
+
+    .primary-nav {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      background-color: var(--canvas);
+      height: 56px;
+      box-shadow: inset 0 -1px 0 var(--hairline-soft);
+      display: flex;
+      align-items: center;
+    }
+
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sp-lg);
+    }
+
+    .brand-mark {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sp-sm);
+      font-family: var(--font-display);
+      font-size: 26px;
+      letter-spacing: 0.03em;
+      line-height: 1;
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-xl);
+      height: 56px;
+    }
+
+    .nav-link {
+      font-size: 16px;
+      font-weight: 500;
+      height: 100%;
+      display: inline-flex;
+      align-items: center;
+      border-bottom: 2px solid transparent;
+    }
+
+    .nav-link.is-active,
+    .nav-link:hover {
+      border-bottom-color: var(--ink);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-md);
+    }
+
+    .search-pill {
+      background-color: var(--soft-cloud);
+      color: var(--ink);
+      border: 2px solid transparent;
+      border-radius: var(--rounded-md);
+      height: 40px;
+      padding: 8px 16px;
+      font-family: inherit;
+      font-size: 16px;
+      width: 210px;
+      transition: background-color 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+    }
+
+    .search-pill::placeholder {
+      color: var(--mute);
+    }
+
+    .search-pill:focus {
+      outline: none;
+      background-color: var(--canvas);
+      border-color: var(--ink);
+      box-shadow: 0 0 0 12px var(--soft-cloud);
+    }
+
+    .btn-icon-circular {
+      width: 40px;
+      height: 40px;
+      border-radius: var(--rounded-full);
+      background-color: var(--soft-cloud);
+      color: var(--ink);
+      border: none;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      transition: background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-icon-circular:hover {
+      background-color: var(--hairline-soft);
+    }
+
+    .btn-icon-circular:active {
+      transform: scale(0.9);
+    }
+
+    /* ========================================================================
+       BUTTONS (PILL GEOMETRY ONLY — 30px)
+       ======================================================================== */
+    .btn-primary,
+    .btn-secondary,
+    .btn-outline-on-image {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: var(--rounded-lg);
+      font-size: 16px;
+      font-weight: 500;
+      line-height: 1.5;
+      border: none;
+      transition: opacity 0.15s ease, background-color 0.15s ease, transform 0.15s ease;
+    }
+
+    .btn-primary {
+      background-color: var(--ink);
+      color: var(--on-primary);
+      padding: 16px 32px;
+      height: 48px;
+    }
+
+    .btn-primary:hover:not(:disabled) {
+      opacity: 0.85;
+    }
+
+    .btn-primary:active:not(:disabled) {
+      transform: scale(0.92);
+      opacity: 0.5;
+    }
+
+    .btn-primary:disabled {
+      background-color: var(--hairline);
+      color: var(--mute);
+      cursor: not-allowed;
+    }
+
+    .btn-secondary {
+      background-color: var(--soft-cloud);
+      color: var(--ink);
+      padding: 16px 32px;
+      height: 48px;
+    }
+
+    .btn-secondary:hover:not(:disabled) {
+      background-color: var(--hairline-soft);
+    }
+
+    .btn-secondary:active:not(:disabled) {
+      transform: scale(0.92);
+      opacity: 0.5;
+    }
+
+    .btn-secondary:disabled {
+      color: var(--stone);
+      cursor: not-allowed;
+    }
+
+    .btn-outline-on-image {
+      background-color: var(--canvas);
+      color: var(--ink);
+      padding: 12px 24px;
+      min-height: 44px;
+    }
+
+    .btn-outline-on-image:hover {
+      background-color: var(--soft-cloud);
+    }
+
+    .btn-outline-on-image:active {
+      transform: scale(0.92);
+      opacity: 0.5;
+    }
+
+    .filter-chip {
+      background-color: var(--canvas);
+      color: var(--ink);
+      border: 1px solid var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: 8px 16px;
+      height: 40px;
+      font-size: 14px;
+      font-weight: 500;
+      display: inline-flex;
+      align-items: center;
+      transition: background-color 0.15s ease, color 0.15s ease;
+    }
+
+    .filter-chip:hover {
+      border-color: var(--ink);
+    }
+
+    .filter-chip.is-active {
+      background-color: var(--ink);
+      color: var(--on-primary);
+      border-color: var(--ink);
+    }
+
+    /* ========================================================================
+       1. HERO SCROLL-DRIVEN IMAGE SEQUENCE (APPLE PIN & SCRUB + NIKE SYSTEM)
+       ======================================================================== */
+    .hero-scrub-section {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      min-height: 560px;
+      background: radial-gradient(circle at 50% 50%, #eef3f7 0%, #dce5ec 60%, #cfd9e2 100%);
+      overflow: hidden;
+      border-bottom: 1px solid var(--hairline-soft);
+    }
+
+    .hero-scrub-inner {
+      position: relative;
+      width: 100%;
+      max-width: 1440px;
+      height: 100%;
+      margin: 0 auto;
+      padding: var(--sp-xl);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .orbit-ring {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: min(64vw, 720px);
+      height: min(64vw, 720px);
+      border: 1px solid rgba(17, 17, 17, 0.1);
+      border-radius: var(--rounded-full);
+      transform: translate(-50%, -50%) rotate(0deg);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .orbit-ring::before,
+    .orbit-ring::after {
+      content: "";
+      position: absolute;
+      width: 8px;
+      height: 8px;
+      border-radius: var(--rounded-full);
+      background-color: var(--ink);
+    }
+
+    .orbit-ring::before {
+      top: -4px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+
+    .orbit-ring::after {
+      bottom: -4px;
+      left: 50%;
+      transform: translateX(-50%);
+      opacity: 0.35;
+    }
+
+    .hero-acts {
+      position: absolute;
+      inset: 0;
+      pointer-events: none;
+    }
+
+    .hero-act {
+      position: absolute;
+      left: 50%;
+      top: 50%;
+      width: 340px;
+      max-width: 34vw;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: flex-start;
+      gap: var(--sp-sm);
+      opacity: 0;
+      pointer-events: none;
+    }
+
+    .hero-act.is-visible {
+      opacity: 1;
+      pointer-events: auto;
+    }
+
+    .hero-act-text {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-sm);
+      mix-blend-mode: difference;
+      color: #ffffff;
+    }
+
+    .hero-act-text .campaign-kicker,
+    .hero-act-text .display-campaign,
+    .hero-act-text .campaign-desc {
+      color: #ffffff;
+    }
+
+    .hero-act .display-campaign {
+      font-size: clamp(44px, 5vw, 76px);
+      line-height: 0.92;
+    }
+
+    .campaign-kicker {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--charcoal);
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+    }
+
+    .campaign-desc {
+      max-width: 340px;
+      color: var(--charcoal);
+      font-size: 15px;
+    }
+
+    .campaign-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: var(--sp-sm);
+      margin-top: var(--sp-xs);
+    }
+
+    .hero-canvas-stage {
+      position: relative;
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    /* ========================================================================
+       1B. SECOND SECTION: 72-FRAME EXPLODED SEQUENCE + SMOKE LOOP
+       ======================================================================== */
+    .anatomy-section {
+      position: relative;
+      width: 100%;
+      height: 100vh;
+      min-height: 600px;
+      background-color: #0d1013;
+      color: var(--on-primary);
+      overflow: hidden;
+    }
+
+    #explodedCanvas {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+      z-index: 1;
+    }
+
+    .anatomy-vignette {
+      position: absolute;
+      inset: 0;
+      z-index: 2;
+      pointer-events: none;
+      background: linear-gradient(90deg, rgba(13, 16, 19, 0.72) 0%, rgba(13, 16, 19, 0.12) 48%, rgba(13, 16, 19, 0.55) 100%);
+    }
+
+    .anatomy-frame {
+      position: relative;
+      z-index: 3;
+      width: 100%;
+      height: 100%;
+      padding: clamp(20px, 7vw, 190px);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sp-xl);
+      pointer-events: none;
+    }
+
+    .anatomy-copy {
+      max-width: 420px;
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--sp-md);
+      pointer-events: auto;
+    }
+
+    .anatomy-copy .campaign-kicker {
+      color: var(--stone);
+    }
+
+    .anatomy-copy .display-campaign {
+      font-size: clamp(44px, 5.2vw, 76px);
+      line-height: 0.92;
+      color: var(--on-primary);
+    }
+
+    .anatomy-copy .campaign-desc {
+      color: var(--soft-cloud);
+    }
+
+    .layer-callouts {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      height: 58%;
+      min-height: 280px;
+      max-width: 320px;
+      pointer-events: none;
+    }
+
+    .layer-callout {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-md);
+      opacity: 0;
+      transform: translateX(18px);
+      transition: opacity 0.3s ease, transform 0.3s ease;
+    }
+
+    .layer-callout.is-active {
+      opacity: 1;
+      transform: translateX(0);
+    }
+
+    .layer-line {
+      width: 42px;
+      height: 1px;
+      background-color: rgba(255, 255, 255, 0.55);
+      position: relative;
+      flex-shrink: 0;
+    }
+
+    .layer-line::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: -3px;
+      width: 7px;
+      height: 7px;
+      border-radius: var(--rounded-full);
+      background-color: var(--on-primary);
+    }
+
+    .layer-info {
+      display: flex;
+      flex-direction: column;
+      gap: 2px;
+    }
+
+    .layer-title {
+      font-size: 12px;
+      font-weight: 500;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--stone);
+    }
+
+    .layer-metric {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--on-primary);
+    }
+
+    .anatomy-hud {
+      position: absolute;
+      right: clamp(20px, 7vw, 190px);
+      bottom: var(--sp-lg);
+      z-index: 4;
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--stone);
+      font-variant-numeric: tabular-nums;
+      pointer-events: none;
+    }
+
+    @media (max-width: 900px) {
+      .anatomy-frame {
+        flex-direction: column;
+        align-items: flex-start;
+        justify-content: flex-end;
+      }
+      .layer-callouts {
+        height: auto;
+        min-height: 0;
+        gap: var(--sp-sm);
+      }
+    }
+      align-items: center;
+      justify-content: center;
+    }
+
+    #velocityCanvas {
+      width: auto;
+      height: 76vh;
+      max-width: 90vw;
+      max-height: 76vh;
+      aspect-ratio: 9 / 11;
+      display: block;
+    }
+
+    .scrub-hud {
+      position: absolute;
+      left: var(--sp-xl);
+      right: var(--sp-xl);
+      bottom: var(--sp-lg);
+      max-width: 1392px;
+      margin: 0 auto;
+      z-index: 4;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: var(--sp-lg);
+    }
+
+    .scroll-cue {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--charcoal);
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    .scrub-meta {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-md);
+    }
+
+    .frame-counter {
+      font-size: 12px;
+      font-weight: 500;
+      color: var(--ink);
+      font-variant-numeric: tabular-nums;
+    }
+
+    .scrub-track {
+      width: 140px;
+      height: 2px;
+      background-color: var(--hairline);
+      position: relative;
+    }
+
+    .scrub-fill {
+      position: absolute;
+      left: 0;
+      top: 0;
+      bottom: 0;
+      width: 0%;
+      background-color: var(--ink);
+    }
+
+    /* ========================================================================
+       2. ZAPATOS PARA DAMAS — AMBIENT GLOW + @PROPERTY --ambiente + CAROUSEL
+       ======================================================================== */
+    .damas-section {
+      padding-top: var(--sp-section);
+      padding-bottom: var(--sp-section);
+    }
+
+    .damas-header {
+      display: flex;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: var(--sp-lg);
+      margin-bottom: var(--sp-xl);
+      flex-wrap: wrap;
+    }
+
+    .damas-ambiente-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: var(--sp-sm);
+      background-color: var(--canvas);
+      border: 1px solid var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: 6px 14px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .damas-ambiente-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: var(--rounded-full);
+      background-color: var(--ambiente);
+      border: 1px solid var(--hairline);
+      transition: --ambiente 600ms ease, background-color 600ms ease;
+    }
+
+    .damas-showcase {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .damas-stage {
+      position: relative;
+      width: 100%;
+      max-width: 840px;
+      height: clamp(380px, 58vh, 560px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--sp-lg);
+    }
+
+    .damas-glow {
+      position: absolute;
+      inset: 6%;
+      width: 88%;
+      height: 88%;
+      object-fit: contain;
+      filter: blur(80px) saturate(1.6);
+      opacity: 0.7;
+      z-index: 0;
+      pointer-events: none;
+      transform: scale(1.08);
+      transition: opacity 0.4s ease;
+    }
+
+    .damas-main-img {
+      position: relative;
+      z-index: 1;
+      width: 100%;
+      height: 100%;
+      max-height: 100%;
+      object-fit: contain;
+      display: block;
+    }
+
+    .damas-carousel-bar {
+      margin-top: var(--sp-xl);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: var(--sp-md);
+    }
+
+    .damas-dots {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-md);
+      padding: var(--sp-xs);
+    }
+
+    .damas-dot {
+      width: 14px;
+      height: 14px;
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--hairline);
+      padding: 0;
+      background-color: var(--ink);
+      transition: transform 0.2s ease;
+    }
+
+    .damas-dot:hover {
+      transform: scale(1.15);
+    }
+
+    .damas-dot.is-active {
+      outline: 2px solid var(--ink);
+      outline-offset: 3px;
+    }
+
+    /* ========================================================================
+       4. TWO-COLUMN SHOWCASE (HOVER SCALE 1.02 + WORN SWAP + BUTTON ELEVATE)
+       ======================================================================== */
+    .mens-section {
+      padding-top: var(--sp-section);
+      padding-bottom: var(--sp-section);
+      border-top: 1px solid var(--hairline);
+    }
+
+    .mens-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: var(--sp-xl);
+    }
+
+    .mens-card {
+      background-color: var(--canvas);
+      border-radius: var(--rounded-none);
+      overflow: hidden;
+      display: flex;
+      flex-direction: column;
+      transition: transform 200ms ease-out, box-shadow 200ms ease-out;
+    }
+
+    .mens-card:hover {
+      transform: scale(1.02);
+      box-shadow: 0 16px 36px rgba(17, 17, 17, 0.14);
+    }
+
+    .mens-media {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      background-color: var(--soft-cloud);
+      overflow: hidden;
+    }
+
+    .mens-media img {
+      position: absolute;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: opacity 200ms ease-out;
+    }
+
+    .mens-img-worn {
+      opacity: 0;
+    }
+
+    .mens-card:hover .mens-img-worn {
+      opacity: 1;
+    }
+
+    .mens-card:hover .mens-img-studio {
+      opacity: 0;
+    }
+
+    .mens-card-body {
+      padding: var(--sp-xl);
+      display: flex;
+      flex-direction: column;
+      align-items: flex-start;
+      gap: var(--sp-sm);
+    }
+
+    /* Interactive button hover elevation (2px + stronger shadow, 200ms ease-out) */
+    .btn-primary,
+    .btn-secondary,
+    .btn-outline-on-image,
+    .btn-icon-circular {
+      transition: transform 200ms ease-out, box-shadow 200ms ease-out, opacity 200ms ease-out, background-color 200ms ease-out;
+    }
+
+    .btn-primary:hover:not(:disabled),
+    .btn-secondary:hover:not(:disabled),
+    .btn-outline-on-image:hover:not(:disabled),
+    .btn-icon-circular:hover:not(:disabled) {
+      transform: translateY(-2px);
+      box-shadow: 0 8px 22px rgba(17, 17, 17, 0.28);
+    }
+
+    @media (max-width: 768px) {
+      .mens-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+
+    .product-card {
+      background-color: var(--canvas);
+      border-radius: var(--rounded-none);
+      padding: 0;
+      display: flex;
+      flex-direction: column;
+    }
+
+    .product-card[hidden] {
+      display: none;
+    }
+
+    .product-card-image {
+      background-color: var(--soft-cloud);
+      border-radius: var(--rounded-none);
+      aspect-ratio: 1 / 1;
+      position: relative;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: var(--sp-xl);
+      overflow: hidden;
+    }
+
+    .badge-promo {
+      position: absolute;
+      top: var(--sp-md);
+      left: var(--sp-md);
+      background-color: var(--canvas);
+      color: var(--ink);
+      border: 1px solid var(--hairline);
+      border-radius: var(--rounded-lg);
+      padding: 4px 12px;
+      font-size: 12px;
+      font-weight: 500;
+    }
+
+    .product-meta {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-sm);
+      padding-top: var(--sp-md);
+      padding-bottom: var(--sp-xl);
+    }
+
+    .swatch-row {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-sm);
+    }
+
+    .swatch-dot {
+      width: 12px;
+      height: 12px;
+      border-radius: var(--rounded-full);
+      border: 1px solid var(--hairline);
+      padding: 0;
+      background-color: var(--ink);
+    }
+
+    .swatch-dot.is-active {
+      outline: 2px solid var(--ink);
+      outline-offset: 2px;
+    }
+
+    .price-row {
+      display: flex;
+      align-items: center;
+      gap: var(--sp-sm);
+      margin-top: var(--sp-xs);
+    }
+
+    .price-sale {
+      color: var(--sale);
+      font-weight: 500;
+    }
+
+    .price-strike {
+      color: var(--mute);
+      text-decoration: line-through;
+    }
+
+    .badge-sale-text {
+      color: var(--sale);
+      font-size: 14px;
+      font-weight: 500;
+    }
+
+    /* ========================================================================
+       3. DESIGN SYSTEM SHOWCASE: PALETTE, TYPOGRAPHY & BUTTON STATES
+       ======================================================================== */
+    .system-divider {
+      border-top: 1px solid var(--hairline);
+      padding-top: var(--sp-section);
+    }
+
+    .palette-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(170px, 1fr));
+      gap: var(--sp-sm);
+    }
+
+    .swatch-card {
+      border: 1px solid var(--hairline-soft);
+      border-radius: var(--rounded-none);
+    }
+
+    .swatch-fill {
+      height: 72px;
+      width: 100%;
+    }
+
+    .swatch-info {
+      padding: var(--sp-md);
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-xxs);
+    }
+
+    .type-table {
+      border-top: 1px solid var(--hairline);
+    }
+
+    .type-row {
+      display: grid;
+      grid-template-columns: 200px 1fr;
+      gap: var(--sp-lg);
+      align-items: baseline;
+      padding: var(--sp-lg) 0;
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .button-lab {
+      background-color: var(--soft-cloud);
+      padding: var(--sp-xl);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: var(--sp-lg);
+    }
+
+    .status-banner {
+      margin-top: var(--sp-md);
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--success);
+      min-height: 21px;
+    }
+
+    /* ========================================================================
+       4. FOOTER
+       ======================================================================== */
+    .site-footer {
+      margin-top: var(--sp-section);
+      border-top: 1px solid var(--hairline);
+      padding-top: var(--sp-section);
+      padding-bottom: var(--sp-xl);
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: var(--sp-xl);
+      padding-bottom: var(--sp-section);
+      border-bottom: 1px solid var(--hairline);
+    }
+
+    .footer-col {
+      display: flex;
+      flex-direction: column;
+      gap: var(--sp-sm);
+    }
+
+    .footer-col-title {
+      font-size: 16px;
+      font-weight: 500;
+      color: var(--ink);
+      margin-bottom: var(--sp-xs);
+    }
+
+    .footer-col a {
+      font-size: 14px;
+      font-weight: 500;
+      color: var(--mute);
+    }
+
+    .footer-col a:hover {
+      color: var(--ink);
+    }
+
+    .footer-legal {
+      padding-top: var(--sp-lg);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: var(--sp-md);
+    }
+
+    /* ========================================================================
+       RESPONSIVE BREAKPOINTS
+       ======================================================================== */
+    @media (max-width: 1023px) {
+      .product-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+      .hero-scrub-inner {
+        padding: var(--sp-lg);
+      }
+      .orbit-ring {
+        width: 300px;
+        height: 300px;
+      }
+      .hero-act {
+        top: auto;
+        bottom: 64px;
+        width: calc(100% - 48px);
+        max-width: 440px;
+        background: rgba(238, 243, 247, 0.86);
+        padding: var(--sp-md);
+      }
+      #velocityCanvas {
+        max-height: 52vh;
+      }
+      .display-campaign {
+        font-size: 64px;
+      }
+      .footer-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 768px) {
+      .nav-links,
+      .search-pill {
+        display: none;
+      }
+      .type-row {
+        grid-template-columns: 1fr;
+        gap: var(--sp-sm);
+      }
+    }
+
+    @media (max-width: 599px) {
+      .container {
+        padding-left: var(--sp-lg);
+        padding-right: var(--sp-lg);
+      }
+      .section {
+        margin-top: var(--sp-xl);
+      }
+      .product-grid {
+        grid-template-columns: 1fr;
+        gap: var(--sp-xs);
+      }
+      .display-campaign {
+        font-size: 48px;
+      }
+      .footer-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <!-- 1. HERO SCROLL-DRIVEN IMAGE SEQUENCE (GSAP PIN & SCRUB) -->
+  <section class="hero-scrub-section" id="hero" aria-label="Radical Velocity secuencia interactiva">
+    <div class="hero-scrub-inner">
+      <div class="orbit-ring" id="orbitRing" aria-hidden="true"></div>
+
+      <div class="hero-canvas-stage">
+        <canvas id="velocityCanvas" width="900" height="1100" aria-label="Secuencia 360 de Radical Velocity"></canvas>
+      </div>
+
+      <div class="hero-acts">
+        <!-- Acto 1: Perfil Lateral -->
+        <div class="hero-act is-visible" id="act1">
+          <div class="hero-act-text">
+            <span class="campaign-kicker">01 / RADICAL RUNNING — NUEVO LANZAMIENTO</span>
+            <h1 class="display-campaign">RADICAL VELOCITY</h1>
+            <p class="body-md campaign-desc">
+              Amortiguación geométrica de doble densidad y malla técnica sin costuras. Haz scroll para inspeccionar cada ángulo cuadro por cuadro.
+            </p>
+          </div>
+          <div class="campaign-actions">
+            <a href="#cards" class="btn-primary">Comprar Velocity</a>
+            <a href="#anatomy" class="btn-outline-on-image">Explorar Tecnología</a>
+          </div>
+        </div>
+
+        <!-- Acto 2: Suela -->
+        <div class="hero-act" id="act2">
+          <div class="hero-act-text">
+            <span class="campaign-kicker">02 / SUELA DE ALTA DENSIDAD</span>
+            <h2 class="display-campaign">TRACCIÓN ABSOLUTA</h2>
+            <p class="body-md campaign-desc">
+              Patrón de agarre radial esculpido para máxima transferencia de energía en asfalto seco o húmedo.
+            </p>
+          </div>
+          <div class="campaign-actions">
+            <a href="#cards" class="btn-primary">Ver Especificaciones</a>
+          </div>
+        </div>
+
+        <!-- Acto 3: Ángulo 3/4 -->
+        <div class="hero-act" id="act3">
+          <div class="hero-act-text">
+            <span class="campaign-kicker">03 / GEOMETRÍA AERODINÁMICA</span>
+            <h2 class="display-campaign">ROMPE TU MARCA</h2>
+            <p class="body-md campaign-desc">
+              Construcción ultraligera con soporte lateral reforzado. Listo para tu próximo kilómetro récord.
+            </p>
+          </div>
+          <div class="campaign-actions">
+            <a href="#cards" class="btn-primary">Elegir Talla</a>
+            <a href="#caballeros" class="btn-outline-on-image">Ver En Uso</a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="scrub-hud">
+      <span class="scroll-cue" id="scrollCue">Scroll para rotar ↓</span>
+      <div class="scrub-meta">
+        <span class="frame-counter" id="frameCounter">FRAME 01 / 90</span>
+        <div class="scrub-track" aria-hidden="true">
+          <div class="scrub-fill" id="scrubFill"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. ANATOMY EXPLODED SECTION: 72 WEBP FRAMES (DOWN = ASSEMBLE, UP = DISASSEMBLE) -->
+  <section class="anatomy-section" id="anatomy" aria-label="Ensamblaje por capas de Radical Velocity">
+    <canvas id="explodedCanvas" width="1280" height="720" aria-label="Secuencia de ensamblaje por capas"></canvas>
+    <div class="anatomy-vignette" aria-hidden="true"></div>
+
+    <div class="anatomy-frame">
+      <div class="anatomy-copy">
+        <span class="campaign-kicker">INGENIERÍA EN 3 CAPAS // ENSAMBLAJE</span>
+        <h2 class="display-campaign">ANATOMÍA VELOCITY</h2>
+        <p class="body-md campaign-desc">
+          Al descender, cada componente se ensambla milimétricamente. Al subir, la estructura vuelve a abrirse por capas.
+        </p>
+        <a href="#cards" class="btn-outline-on-image">Ver Modelos</a>
+      </div>
+
+      <div class="layer-callouts" aria-label="Datos técnicos por capa">
+        <div class="layer-callout" id="layerUpper">
+          <span class="layer-line" aria-hidden="true"></span>
+          <div class="layer-info">
+            <span class="layer-title">01 / Upper &amp; Media Suela</span>
+            <span class="layer-metric">Malla sin costuras · 185 g</span>
+          </div>
+        </div>
+
+        <div class="layer-callout" id="layerPlate">
+          <span class="layer-line" aria-hidden="true"></span>
+          <div class="layer-info">
+            <span class="layer-title">02 / Placa Propulsión</span>
+            <span class="layer-metric">Fibra de Carbono · 1.4 mm</span>
+          </div>
+        </div>
+
+        <div class="layer-callout" id="layerSole">
+          <span class="layer-line" aria-hidden="true"></span>
+          <div class="layer-info">
+            <span class="layer-title">03 / Suela Exterior</span>
+            <span class="layer-metric">Agarre Radial · +24% Tracción</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="anatomy-hud" id="anatomyCounter">CAPA 01 / 72</div>
+  </section>
+
+  <main class="container">
+
+    <!-- 3. ZAPATOS PARA DAMAS (AMBIENT GLOW + @PROPERTY --ambiente + CARRUSEL 5s) -->
+    <section class="section damas-section" id="cards" aria-label="Zapatos para Damas">
+      <div class="damas-header">
+        <div>
+          <span class="caption-sm">RADICAL WOMEN // COLECCIÓN</span>
+          <h2 class="heading-xl">ZAPATOS PARA DAMAS</h2>
+        </div>
+      </div>
+
+      <div class="damas-showcase">
+        <div class="damas-stage">
+          <img id="damasGlowImg" class="damas-glow" src="assets/damas/dama-1.png" width="1500" height="2000" alt="" aria-hidden="true" />
+          <img id="damasMainImg" class="damas-main-img" src="assets/damas/dama-1.png" width="1500" height="2000" alt="Radical Air-Cell Noir" />
+        </div>
+      </div>
+
+      <div class="damas-carousel-bar">
+        <button type="button" class="btn-icon-circular" id="damasPrev" aria-label="Modelo anterior">‹</button>
+        <div class="damas-dots" id="damasDots" role="tablist" aria-label="Seleccionar modelo para damas">
+          <button type="button" class="damas-dot is-active" data-idx="0" style="background:#111111;" role="tab" aria-selected="true" aria-label="Radical Air-Cell Noir"></button>
+          <button type="button" class="damas-dot" data-idx="1" style="background:#ff4b5c;" role="tab" aria-selected="false" aria-label="Radical Air-Cell Coral"></button>
+          <button type="button" class="damas-dot" data-idx="2" style="background:#c58a3c;" role="tab" aria-selected="false" aria-label="Radical Knit Noir Gold"></button>
+          <button type="button" class="damas-dot" data-idx="3" style="background:#beaffd;" role="tab" aria-selected="false" aria-label="Radical Air-Cell Lilac"></button>
+          <button type="button" class="damas-dot" data-idx="4" style="background:#1d2b53;" role="tab" aria-selected="false" aria-label="Radical Knit Navy"></button>
+          <button type="button" class="damas-dot" data-idx="5" style="background:#d8cfc8;" role="tab" aria-selected="false" aria-label="Radical Knit Sand"></button>
+        </div>
+        <button type="button" class="btn-icon-circular" id="damasNext" aria-label="Siguiente modelo">›</button>
+      </div>
+    </section>
+
+    <!-- 4. TWO-COLUMN SHOWCASE (HOVER: CARD SCALE 1.02 + WORN IMAGE + BUTTONS +2PX) -->
+    <section class="section mens-section" id="caballeros" aria-label="Modelos destacados">
+      <div class="damas-header">
+        <div>
+          <span class="caption-sm">RADICAL PERFORMANCE // EN USO</span>
+          <h2 class="heading-xl">ESTILO EN MOVIMIENTO</h2>
+        </div>
+      </div>
+
+      <div class="mens-grid">
+        <article class="mens-card">
+          <div class="mens-media">
+            <img class="mens-img-studio" src="assets/caballeros/black-studio.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Radical Velocity Black" />
+            <img class="mens-img-worn" src="assets/caballeros/black-worn.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Hombre usando Radical Velocity Black" />
+          </div>
+        </article>
+
+        <article class="mens-card">
+          <div class="mens-media">
+            <img class="mens-img-studio" src="assets/caballeros/navy-studio.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Radical Runner Navy" />
+            <img class="mens-img-worn" src="assets/caballeros/navy-worn.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Hombre usando Radical Runner Navy" />
+          </div>
+        </article>
+
+        <article class="mens-card">
+          <div class="mens-media">
+            <img class="mens-img-studio" src="assets/caballeros/white-studio.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Radical Velocity White" />
+            <img class="mens-img-worn" src="assets/caballeros/white-worn.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Hombre usando Radical Velocity White" />
+          </div>
+        </article>
+
+        <article class="mens-card">
+          <div class="mens-media">
+            <img class="mens-img-studio" src="assets/caballeros/olive-studio.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Radical Trail Olive" />
+            <img class="mens-img-worn" src="assets/caballeros/olive-worn.jpg" width="1200" height="1500" loading="lazy" decoding="async" alt="Hombre usando Radical Trail Olive" />
+          </div>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <script>
+    /* ========================================================================
+       SCROLL-DRIVEN IMAGE SEQUENCE (APPLE-STYLE CANVAS + GSAP PIN & SCRUB)
+       ======================================================================== */
+    (function initVelocityScrub() {
+      const canvas = document.getElementById('velocityCanvas');
+      const ctx = canvas.getContext('2d');
+      const frameCounter = document.getElementById('frameCounter');
+      const scrubFill = document.getElementById('scrubFill');
+      const scrollCue = document.getElementById('scrollCue');
+      const orbitRing = document.getElementById('orbitRing');
+      const acts = [
+        document.getElementById('act1'),
+        document.getElementById('act2'),
+        document.getElementById('act3')
+      ];
+
+      const TOTAL_FRAMES = 90;
+      const sources = [
+        'assets/velocity-1.png',
+        'assets/velocity-2.png',
+        'assets/velocity-3.png'
+      ];
+      const images = [];
+      let loadedCount = 0;
+
+      function drawImageCover(img, alpha, scale, offsetY) {
+        if (!img || !img.complete || img.naturalWidth === 0) return;
+        const cw = canvas.width;
+        const ch = canvas.height;
+        const ratio = Math.min(cw / img.naturalWidth, ch / img.naturalHeight) * scale;
+        const drawW = img.naturalWidth * ratio;
+        const drawH = img.naturalHeight * ratio;
+        const dx = (cw - drawW) / 2;
+        const dy = (ch - drawH) / 2 + offsetY;
+
+        ctx.save();
+        ctx.globalAlpha = alpha;
+        ctx.drawImage(img, dx, dy, drawW, drawH);
+        ctx.restore();
+      }
+
+      function updateOrbitingActs(clamped) {
+        if (orbitRing) {
+          orbitRing.style.transform = `translate(-50%, -50%) rotate(${(clamped * 240).toFixed(1)}deg)`;
+        }
+
+        const isMobile = window.innerWidth <= 1023;
+        const actIndex = clamped < 0.34 ? 0 : clamped < 0.68 ? 1 : 2;
+
+        // Each act orbits smoothly around the centered shoe along an ellipse
+        const orbitConfigs = [
+          { startDeg: 185, endDeg: 235, fadeStart: 0.0, fadePeak: 0.15, fadeEnd: 0.38 },
+          { startDeg: 325, endDeg: 385, fadeStart: 0.28, fadePeak: 0.50, fadeEnd: 0.72 },
+          { startDeg: 130, endDeg: 185, fadeStart: 0.62, fadePeak: 0.84, fadeEnd: 1.05 }
+        ];
+
+        const rx = Math.min(window.innerWidth * 0.34, 460);
+        const ry = Math.min(window.innerHeight * 0.18, 135);
+
+        acts.forEach((el, idx) => {
+          const cfg = orbitConfigs[idx];
+          const isVisible = idx === actIndex;
+          el.classList.toggle('is-visible', isVisible);
+
+          let alpha = 0;
+          if (clamped >= cfg.fadeStart && clamped <= cfg.fadeEnd) {
+            if (clamped <= cfg.fadePeak) {
+              alpha = idx === 0 && clamped < 0.05 ? 1 : (clamped - cfg.fadeStart) / Math.max(0.01, cfg.fadePeak - cfg.fadeStart);
+            } else {
+              alpha = idx === 2 && clamped > 0.9 ? 1 : 1 - (clamped - cfg.fadePeak) / Math.max(0.01, cfg.fadeEnd - cfg.fadePeak);
+            }
+          }
+          alpha = Math.max(0, Math.min(1, alpha));
+          el.style.opacity = isVisible ? '1' : alpha.toFixed(2);
+
+          if (isMobile) {
+            el.style.left = '50%';
+            el.style.top = 'auto';
+            el.style.transform = 'translate(-50%, 0)';
+            return;
+          }
+
+          const localT = Math.max(0, Math.min(1, (clamped - cfg.fadeStart) / Math.max(0.01, cfg.fadeEnd - cfg.fadeStart)));
+          const deg = cfg.startDeg + (cfg.endDeg - cfg.startDeg) * localT;
+          const rad = (deg * Math.PI) / 180;
+          const ox = Math.cos(rad) * rx;
+          const oy = Math.sin(rad) * ry;
+          el.style.transform = 'none';
+          el.style.left = `calc(50% + ${ox.toFixed(1)}px - 170px)`;
+          el.style.top = `calc(50% + ${oy.toFixed(1)}px - 125px)`;
+        });
+      }
+
+      function renderSequence(progress) {
+        const clamped = Math.max(0, Math.min(1, progress));
+        const currentFrame = Math.min(TOTAL_FRAMES, Math.max(1, Math.round(clamped * (TOTAL_FRAMES - 1)) + 1));
+        frameCounter.textContent = `FRAME ${String(currentFrame).padStart(2, '0')} / ${TOTAL_FRAMES}`;
+        scrubFill.style.width = `${(clamped * 100).toFixed(1)}%`;
+        scrollCue.style.opacity = clamped > 0.06 ? '0' : '1';
+
+        updateOrbitingActs(clamped);
+
+        ctx.clearRect(0, 0, canvas.width, canvas.height);
+
+        // Interpolate across the 3 keyframe photos keeping the shoe dead-center
+        if (clamped < 0.34) {
+          const t = clamped / 0.34;
+          drawImageCover(images[0], 1, 0.96 + t * 0.06, 0);
+        } else if (clamped < 0.5) {
+          const t = (clamped - 0.34) / 0.16;
+          drawImageCover(images[0], 1 - t, 1.02 + t * 0.03, 0);
+          drawImageCover(images[1], t, 0.96 + t * 0.06, 0);
+        } else if (clamped < 0.68) {
+          const t = (clamped - 0.5) / 0.18;
+          drawImageCover(images[1], 1, 1.02 + t * 0.04, 0);
+        } else if (clamped < 0.84) {
+          const t = (clamped - 0.68) / 0.16;
+          drawImageCover(images[1], 1 - t, 1.06 - t * 0.04, 0);
+          drawImageCover(images[2], t, 0.96 + t * 0.06, 0);
+        } else {
+          const t = (clamped - 0.84) / 0.16;
+          drawImageCover(images[2], 1, 1.02 + t * 0.04, 0);
+        }
+      }
+
+      sources.forEach((src, i) => {
+        const img = new Image();
+        img.src = src;
+        img.onload = () => {
+          loadedCount++;
+          if (i === 0 || loadedCount === sources.length) {
+            renderSequence(0);
+          }
+        };
+        images[i] = img;
+      });
+
+      if (window.gsap && window.ScrollTrigger) {
+        gsap.registerPlugin(ScrollTrigger);
+        const seqState = { progress: 0 };
+
+        gsap.to(seqState, {
+          progress: 1,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '#hero',
+            start: 'top top',
+            end: '+=2400',
+            pin: true,
+            scrub: 0.6,
+            anticipatePin: 1,
+            onUpdate: (self) => {
+              renderSequence(self.progress);
+            }
+          }
+        });
+      }
+    })();
+
+    /* ========================================================================
+       SECOND SECTION: 72 WEBP FRAMES (DOWN = ASSEMBLE, UP = DISASSEMBLE)
+       ======================================================================== */
+    (function initAnatomyExploded() {
+      const canvas = document.getElementById('explodedCanvas');
+      const ctx = canvas.getContext('2d');
+      const counter = document.getElementById('anatomyCounter');
+      const callouts = [
+        { el: document.getElementById('layerUpper'), maxProgress: 0.72 },
+        { el: document.getElementById('layerPlate'), maxProgress: 0.55 },
+        { el: document.getElementById('layerSole'), maxProgress: 0.38 }
+      ];
+
+      const FRAME_COUNT = 72;
+      const frames = new Array(FRAME_COUNT);
+      let currentDrawn = -1;
+
+      function drawExplodedFrame(index) {
+        const idx = Math.max(0, Math.min(FRAME_COUNT - 1, index));
+        const img = frames[idx];
+        if (!img || !img.complete || img.naturalWidth === 0) return;
+        if (currentDrawn === idx) return;
+        currentDrawn = idx;
+
+        const cw = canvas.width;
+        const ch = canvas.height;
+        const scale = Math.max(cw / img.naturalWidth, ch / img.naturalHeight);
+        const dw = img.naturalWidth * scale;
+        const dh = img.naturalHeight * scale;
+        const dx = (cw - dw) / 2;
+        const dy = (ch - dh) / 2;
+
+        ctx.clearRect(0, 0, cw, ch);
+        ctx.drawImage(img, dx, dy, dw, dh);
+      }
+
+      for (let i = 0; i < FRAME_COUNT; i++) {
+        const img = new Image();
+        const num = String(i + 1).padStart(2, '0');
+        img.src = `assets/exploded/frame-${num}.webp`;
+        if (i === FRAME_COUNT - 1) {
+          img.onload = () => drawExplodedFrame(FRAME_COUNT - 1);
+        }
+        frames[i] = img;
+      }
+
+      callouts.forEach((c) => c.el.classList.add('is-active'));
+      counter.textContent = `CAPA 72 / ${FRAME_COUNT}`;
+
+      if (window.gsap && window.ScrollTrigger) {
+        const state = { progress: 0 };
+        gsap.to(state, {
+          progress: 1,
+          ease: 'none',
+          scrollTrigger: {
+            trigger: '#anatomy',
+            start: 'top top',
+            end: '+=2200',
+            pin: true,
+            scrub: 0.5,
+            anticipatePin: 1,
+            onUpdate: (self) => {
+              // Scroll down (0 -> 1): frame 72 (open) -> frame 01 (assembled)
+              // Scroll up   (1 -> 0): frame 01 (assembled) -> frame 72 (open)
+              const idx = (FRAME_COUNT - 1) - Math.round(self.progress * (FRAME_COUNT - 1));
+              drawExplodedFrame(idx);
+              counter.textContent = `CAPA ${String(idx + 1).padStart(2, '0')} / ${FRAME_COUNT}`;
+              callouts.forEach((c) => {
+                c.el.classList.toggle('is-active', self.progress <= c.maxProgress);
+              });
+            }
+          }
+        });
+      }
+    })();
+
+    /* ========================================================================
+       ZAPATOS PARA DAMAS: CANVAS DOMINANT COLOR -> --ambiente + 5s CAROUSEL
+       ======================================================================== */
+    (function initDamasShowcase() {
+      const models = [
+        { src: 'assets/damas/dama-1.png', title: 'Radical Air-Cell Noir' },
+        { src: 'assets/damas/dama-2.png', title: 'Radical Air-Cell Coral' },
+        { src: 'assets/damas/dama-3.png', title: 'Radical Knit Noir Gold' },
+        { src: 'assets/damas/dama-4.png', title: 'Radical Air-Cell Lilac' },
+        { src: 'assets/damas/dama-5.png', title: 'Radical Knit Navy' },
+        { src: 'assets/damas/dama-6.png', title: 'Radical Knit Sand' }
+      ];
+
+      const mainImg = document.getElementById('damasMainImg');
+      const glowImg = document.getElementById('damasGlowImg');
+      const ambienteLabel = document.getElementById('ambienteLabel');
+      const dots = Array.from(document.querySelectorAll('.damas-dot'));
+      const prevBtn = document.getElementById('damasPrev');
+      const nextBtn = document.getElementById('damasNext');
+
+      const sampleCanvas = document.createElement('canvas');
+      sampleCanvas.width = 48;
+      sampleCanvas.height = 48;
+      const sampleCtx = sampleCanvas.getContext('2d', { willReadFrequently: true });
+
+      let currentIndex = 0;
+      let autoTimer = null;
+
+      function extractDominantColor(img) {
+        try {
+          sampleCtx.clearRect(0, 0, 48, 48);
+          sampleCtx.drawImage(img, 0, 0, 48, 48);
+          const data = sampleCtx.getImageData(0, 0, 48, 48).data;
+
+          let rSum = 0, gSum = 0, bSum = 0, count = 0;
+
+          for (let i = 0; i < data.length; i += 4) {
+            const a = data[i + 3];
+            if (a < 128) continue; // Skip transparent PNG background
+            rSum += data[i];
+            gSum += data[i + 1];
+            bSum += data[i + 2];
+            count++;
+          }
+
+          if (count === 0) return;
+          const avgR = rSum / count;
+          const avgG = gSum / count;
+          const avgB = bSum / count;
+
+          // Soften into an ambient background tone so #111111 ink stays legible
+          const ambR = Math.round(avgR * 0.35 + 245 * 0.65);
+          const ambG = Math.round(avgG * 0.35 + 245 * 0.65);
+          const ambB = Math.round(avgB * 0.35 + 245 * 0.65);
+
+          const hex = '#' + [ambR, ambG, ambB].map((v) => v.toString(16).padStart(2, '0')).join('');
+          document.documentElement.style.setProperty('--ambiente', hex);
+          document.body.style.setProperty('--ambiente', hex);
+          if (ambienteLabel) {
+            ambienteLabel.textContent = `--ambiente: ${hex}`;
+          }
+        } catch (err) {
+          // Fallback if canvas read is blocked
+        }
+      }
+
+      mainImg.addEventListener('load', () => extractDominantColor(mainImg));
+
+      function selectModel(idx) {
+        currentIndex = (idx + models.length) % models.length;
+        const m = models[currentIndex];
+        mainImg.src = m.src;
+        mainImg.alt = m.title;
+        glowImg.src = m.src;
+
+        dots.forEach((d, i) => {
+          const active = i === currentIndex;
+          d.classList.toggle('is-active', active);
+          d.setAttribute('aria-selected', String(active));
+        });
+      }
+
+      function resetAutoPlay() {
+        clearInterval(autoTimer);
+        autoTimer = setInterval(() => {
+          selectModel(currentIndex + 1);
+        }, 5000);
+      }
+
+      prevBtn.addEventListener('click', () => {
+        selectModel(currentIndex - 1);
+        resetAutoPlay();
+      });
+
+      nextBtn.addEventListener('click', () => {
+        selectModel(currentIndex + 1);
+        resetAutoPlay();
+      });
+
+      dots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          selectModel(Number(dot.dataset.idx));
+          resetAutoPlay();
+        });
+      });
+
+      if (mainImg.complete) {
+        extractDominantColor(mainImg);
+      }
+      resetAutoPlay();
+    })();
+
+    // Auto-retry any mens-media image if local dev server drops a concurrent connection
+    document.querySelectorAll('.mens-media img').forEach((img) => {
+      img.addEventListener('error', () => {
+        const retries = Number(img.dataset.retries || '0');
+        if (retries < 3) {
+          img.dataset.retries = String(retries + 1);
+          setTimeout(() => { img.src = img.src; }, 400 * (retries + 1));
+        }
+      });
+    });
+
+    document.querySelectorAll('.mens-card').forEach((card) => {
+      card.addEventListener('mouseenter', () => {
+        const worn = card.querySelector('.mens-img-worn');
+        if (worn && (!worn.complete || worn.naturalWidth === 0)) {
+          worn.src = worn.getAttribute('src');
+        }
+      });
+    });
+  </script>
+</body>
+</html>
